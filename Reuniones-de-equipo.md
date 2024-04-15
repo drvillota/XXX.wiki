@@ -31,7 +31,4 @@ La próxima reunión se programará para la fecha **15/04/2024** a las **21:00pm
 **Observaciones Finales:**
 La reunión concluyó de manera satisfactoria, con los objetivos establecidos y un plan claro para avanzar en el desarrollo del proyecto de la aplicación móvil 'Vinilos'.
 
-**Firmado:**
-[Nombre y Firma de David Ruiz Villota]
-
 *Nota: El acta de reunión está sujeta a revisión y aprobación por parte de los miembros del equipo.*
