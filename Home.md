@@ -1,7 +1,13 @@
 Bienvenidos al Repositorio para la versión móvil de la app **'Vinilos'.**
 
-## Integrantes responsables del proyecto
+# Contenido
 
-Nombre | Correo
--- | --
-David Alejandro Ruiz Villota | [dr.villota@uniandes.edu.co](mailto:dr.villota@uniandes.edu.co)
+¡Con confianza! Sigue y paséate por nuestra wiki. Esto es lo que encontrarás.
+
+* [Nuestro Equipo](https://github.com/drvillota/MISW4203-202412-Grupo022/wiki/Nuestro-equipo): Conoce y contacta a los integrantes del equipo.
+* [Sprints](https://github.com/drvillota/MISW4203-202412-Grupo022/wiki/Sprints): Conoce más sobre la planeación, etapas e iteraciones del proyecto.
+> * [Inception](https://github.com/drvillota/MISW4203-202412-Grupo022/wiki/Inception)
+> * [Sprint 1](https://github.com/drvillota/MISW4203-202412-Grupo022/wiki/Sprint-1)
+> * [Sprint 2](https://github.com/drvillota/MISW4203-202412-Grupo022/wiki/Sprint-2)
+> * [Sprint 3](https://github.com/drvillota/MISW4203-202412-Grupo022/wiki/Sprint-3)
+* [Reuniones de equipo](https://github.com/drvillota/MISW4203-202412-Grupo022/wiki/Reuniones-de-equipo): Encuentra videos, actas, bitácoras y más de todas los encuentros a lo largo del proyecto.
