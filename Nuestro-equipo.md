@@ -1,6 +1,4 @@
-Repositorio para la versión móvil de la app **'Vinilos'.**
-
-## Integrantes responsables del proyecto
+# Integrantes responsables del proyecto
 
 Nombre | Correo
 -- | --
