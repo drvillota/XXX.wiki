@@ -1,1 +1,7 @@
-Welcome to the MISW4203-202412-Grupo022 wiki!
+Bienvenidos al Repositorio para la versión móvil de la app **'Vinilos'.**
+
+## Integrantes responsables del proyecto
+
+Nombre | Correo
+-- | --
+David Alejandro Ruiz Villota | [dr.villota@uniandes.edu.co](mailto:dr.villota@uniandes.edu.co)
