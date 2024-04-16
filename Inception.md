@@ -3,5 +3,6 @@
 1. Elaborar la planificación detallada de los sprints de desarrollo.
 2. Crear una versión inicial del diseño de la experiencia de usuario (UX) y la interfaz de usuario (UI) de la aplicación.
 
-## Material _Inception_
+## Contenido _Inception_
 
+* [Backlog](https://github.com/drvillota/MISW4203-202412-Grupo022/wiki/Backlog)
