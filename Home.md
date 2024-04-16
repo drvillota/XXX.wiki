@@ -5,7 +5,7 @@ Bienvenidos al Repositorio para la versión móvil de la app **'Vinilos'.**
 ¡Con confianza! Sigue y paséate por nuestra wiki. Esto es lo que encontrarás.
 
 * [Nuestro Equipo](https://github.com/drvillota/MISW4203-202412-Grupo022/wiki/Nuestro-equipo): Conoce y contacta a los integrantes del equipo.
-* [Sprints](https://github.com/drvillota/MISW4203-202412-Grupo022/wiki/Sprints): Conoce más sobre la planeación, etapas e iteraciones del proyecto.
+* Conoce más sobre la planeación, etapas e iteraciones del proyecto:
 > * [Inception](https://github.com/drvillota/MISW4203-202412-Grupo022/wiki/Inception)
 > * [Sprint 1](https://github.com/drvillota/MISW4203-202412-Grupo022/wiki/Sprint-1)
 > * [Sprint 2](https://github.com/drvillota/MISW4203-202412-Grupo022/wiki/Sprint-2)
