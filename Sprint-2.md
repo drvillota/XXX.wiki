@@ -1,0 +1,7 @@
+Durante el segundo sprint, nos concentraremos en ampliar las funcionalidades del sistema. Se dará prioridad a las tareas relacionadas con la consulta de información de álbumes y artistas.
+
+Código    | Nombre              | Descripción               | Actividades | Puntos HU | Responsable |
+--------- | ------------------- | ------------------------- | ----------- | --------- | ----------- |
+HU03 | Consultar la información detallada de un álbum | Como usuario visitante quiero ver el detalle de un álbum para ampliar la información sobre él. | <ul><li>Crear la vista detallada de un álbum.</li><li>Implementar la lógica para obtener los detalles del álbum desde el back-end.</li><li>Realizar pruebas de visualización y funcionalidad.</li></ul> | 8 | @drvillota |
+HU04 | Consultar el listado de artistas | Como usuario visitante quiero ver el listado de artistas para escoger lo que más me interesan. | <ul><li>Crear la vista para mostrar el listado de artistas.</li><li>Implementar la lógica para consultar y mostrar la lista de artistas desde el back-end.</li><li>Realizar pruebas de visualización y navegación.</li></ul> | 5 | @drvillota |
+HU05 | Consultar la información detallada de un artista | Como usuario visitante quiero ver el detalle de un artista para ampliar la información sobre él. | <ul><li>Crear la vista detallada de un artista.</li><li>Implementar la lógica para obtener los detalles del artista desde el back-end.</li><li>Realizar pruebas de visualización y funcionalidad.</li></ul> | 8 | @drvillota |
