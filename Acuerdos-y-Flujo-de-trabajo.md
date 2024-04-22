@@ -16,9 +16,10 @@ Repositorio local de desarrollo | /ruta/al/repositorio/MISW4203-202412-Grupo022 
 |Nombre rama   |Propósito   |
 |---|---|
 |Main   | Esta rama contiene el paquete de funcionalidades entregadas al cliente.   |
-|Release   | Esta rama contiene el paquete de funcionalidades listas para ser entregadas, aquí se pueden realizar ajustes menores a la funcionalidad, pruebas o documentación de código.   |
+|Release   | Esta rama contiene el paquete de funcionalidades listas para ser entregadas.   |
 |Desarrollo   | En esta rama se integran los cambios desarrollados en cada feature. |
 |Features   | Cada rama feature contiene la implementación de una funcionalidad o historia de usuario. |
+|Hotfix   | En esta rama se pueden realizar ajustes menores a la funcionalidad, pruebas o documentación de código. |
 
 ### Flujo
 ---
