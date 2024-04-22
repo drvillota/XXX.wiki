@@ -25,10 +25,38 @@ Hora: 22:00pm - 23:00pm
 5. **Configuración del Tablero de Actividades:**
    Se acordó la configuración del tablero de actividades, que servirá como una herramienta visual para el seguimiento del progreso del proyecto. En este tablero se reflejarán las tareas pendientes, en progreso y completadas, brindando una visión clara del estado del proyecto en todo momento. El tablero contará con las columnas **ToDo, Diseño, Implementación, Integración, Pruebas y Done**
 
-**Próxima Reunión:**
-La próxima reunión se programará para la fecha **15/04/2024** a las **21:00pm**, donde se revisará el avance del proyecto y se procederá a dar inicio al Sprint 1
 
 **Observaciones Finales:**
 La reunión concluyó de manera satisfactoria, con los objetivos establecidos y un plan claro para avanzar en el desarrollo del proyecto de la aplicación móvil 'Vinilos'.
+
+**Próxima Reunión:**
+La próxima reunión se programará para la fecha **15/04/2024** a las **21:00pm**, donde se revisará el avance del proyecto y se procederá a dar inicio al Sprint 1
+
+*Nota: El acta de reunión está sujeta a revisión y aprobación por parte de los miembros del equipo.*
+
+
+# Reunión de equipo W3
+
+**Acta de Reunión de Equipo - Proyecto de Aplicación Móvil 'Vinilos' - Avance _Sprint 1_**
+
+Fecha: 15/04/2024
+Hora: 21:00pm - 22:00pm
+
+**Asistentes:**
+- David Alejandro Ruiz Villota
+
+**Temas Discutidos:**
+
+1. **Retrospectiva de la Iteración Inception:** Se dedicó un tiempo al análisis retrospectivo de la iteración Inception. Se discutieron los logros alcanzados, los desafíos encontrados y las lecciones aprendidas para mejorar en futuras iteraciones.
+2. **Revisión de Actividades del Sprint 1 - Proyecto 'Vinilos':**
+Se procedió a revisar detalladamente las actividades planificadas para el Sprint 1 del proyecto de la aplicación móvil 'Vinilos'. Cada tarea fue evaluada en términos de progreso y se actualizaron los estados correspondientes en el backlog del proyecto.
+3. **Actualización de la Wiki:**
+Se llevó a cabo la actualización de la documentación en la Wiki del equipo. Se añadieron nuevas entradas, se corrigieron errores y se aseguró que la información estuviera al día y accesible para todos los miembros del equipo.
+
+**Observaciones Finales:**
+La reunión se desarrolló de manera productiva y se lograron abordar los puntos de agenda de manera satisfactoria.
+
+**Próxima Reunión:**
+La próxima reunión se programará para la fecha **22/04/2024** a las **21:00pm**, se continuará el proyecto y se planea la semana de entrega del Sprint 1.
 
 *Nota: El acta de reunión está sujeta a revisión y aprobación por parte de los miembros del equipo.*
