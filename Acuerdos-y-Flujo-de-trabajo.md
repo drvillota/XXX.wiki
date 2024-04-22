@@ -23,8 +23,8 @@ Repositorio local de desarrollo | /ruta/al/repositorio/MISW4203-202412-Grupo022 
 ### Flujo
 ---
 
-![image](https://github.com/drvillota/MISW4203-202412-Grupo022/assets/60241754/3ff49ac8-9d48-44e7-85da-265aaa4ef96b)
-  
+<img src="https://wac-cdn.atlassian.com/dam/jcr:cc0b526e-adb7-4d45-874e-9bcea9898b4a/04%20Hotfix%20branches.svg?cdnVersion=1568" width="auto" height="500">
+
 ### Acuerdos
 ---
 
