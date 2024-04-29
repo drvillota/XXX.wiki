@@ -75,6 +75,7 @@ Hora: 21:00pm - 22:00pm
 
 **Asistentes:**
 - David Alejandro Ruiz Villota
+- Juan Bermudez
 
 **Temas Discutidos:**
 
