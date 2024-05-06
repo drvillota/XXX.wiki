@@ -16,3 +16,5 @@ Durante el Sprint 1 del proyecto 'Vinilos', se logró realizar avances significa
 Es importante reconocer que no logré alcanzar el nivel de avance deseado debido a esta carencia en el diseño y desarrollo UX/UI. Esta situación nos ha llevado a reflexionar sobre la importancia de una planificación más exhaustiva y un mayor compromiso.
 
 Como integrante del equipo, me comprometo a ponerme al tanto con las tareas no desarrolladas en el Sprint 1 y a entregar las tareas correspondientes para el Sprint 2 de manera oportuna. Es crucial aprender de esta experiencia y redoblar nuestros esfuerzos para garantizar un progreso más sólido en los próximos sprints.
+
+**David Alejandro Ruiz Villota - Equipo 22**
