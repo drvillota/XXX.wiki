@@ -92,3 +92,27 @@ Con todos los temas tratados y los acuerdos establecidos, se da por finalizada l
 La próxima reunión se programará para la fecha **29/04/2024** a las **21:00pm**, se dará inicio a la planeación de la semana de avance del Sprint 2.
 
 *Nota: El acta de reunión está sujeta a revisión y aprobación por parte de los miembros del equipo.*
+
+
+***
+
+# Reunión de equipo W6
+
+**Acta de Reunión de Equipo - Proyecto de Aplicación Móvil 'Vinilos' - Cierre _Sprint 2_**
+
+Fecha: 06/05/2024
+Hora: 21:00pm - 22:00pm
+
+**Asistentes:**
+- David Alejandro Ruiz Villota
+
+**Temas Discutidos:**
+
+
+**Observaciones Finales:**
+
+
+**Próxima Reunión:**
+La próxima reunión se programará para la fecha **13/05/2024** a las **21:00pm**, se dará inicio a la semana de avance del Sprint 3.
+
+*Nota: El acta de reunión está sujeta a revisión y aprobación por parte de los miembros del equipo.*
