@@ -103,14 +103,18 @@ La próxima reunión se programará para la fecha **29/04/2024** a las **21:00pm
 Fecha: 06/05/2024
 Hora: 21:00pm - 22:00pm
 
-**Asistentes:**
-- David Alejandro Ruiz Villota
-
 **Temas Discutidos:**
 
+1. **Revisión del Tablero del Proyecto:** Se realizó una revisión exhaustiva del tablero del proyecto para evaluar el progreso de las tareas asignadas durante el Sprint 2. Se identificaron posibles obstáculos que pudieran haber afectado el cumplimiento de los objetivos establecidos.
+
+2. **Modificación de la Wiki:** Se procedió a realizar modificaciones en la wiki del proyecto para reflejar los cambios y avances realizados durante el Sprint 2. Se aseguró que la documentación esté actualizada y sea accesible.
+
+3. **Revisión de Actividades Pendientes:** Se revisaron las actividades pendientes para el cierre del Sprint 2, identificando aquellas que requieren atención prioritaria y asignando responsables para su seguimiento. Se establecieron plazos claros para completar las tareas restantes.
 
 **Observaciones Finales:**
 
+- Se enfatizó la importancia de mantener un compromiso constante y transparente, así como de actualizar regularmente el estado de las tareas en el tablero del proyecto.
+- Con todos los temas tratados y los acuerdos establecidos, se da por finalizada la reunión.
 
 **Próxima Reunión:**
 La próxima reunión se programará para la fecha **13/05/2024** a las **21:00pm**, se dará inicio a la semana de avance del Sprint 3.
