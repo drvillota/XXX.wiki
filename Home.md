@@ -9,7 +9,7 @@ Bienvenidos al Repositorio para la versión móvil de la app **'Vinilos'.**
 > * [Acuerdos y flujo de trabajo](https://github.com/drvillota/MISW4203-202412-Grupo022/wiki/Acuerdos-y-Flujo-de-trabajo)
 > * [Inception](https://github.com/drvillota/MISW4203-202412-Grupo022/wiki/Inception)
 >> * [Backlog](https://github.com/drvillota/MISW4203-202412-Grupo022/wiki/Backlog)
->> * [UX/UI](https://github.com/drvillota/MISW4203-202412-Grupo022/wiki/UX-UI)
+>> * [UX/UI](https://github.com/drvillota/MISW4203-202412-Grupo022/wiki/UX‐UI)
 > * [Sprint 1](https://github.com/drvillota/MISW4203-202412-Grupo022/wiki/Sprint-1)
 > * [Sprint 2](https://github.com/drvillota/MISW4203-202412-Grupo022/wiki/Sprint-2)
 > * [Sprint 3](https://github.com/drvillota/MISW4203-202412-Grupo022/wiki/Sprint-3)
